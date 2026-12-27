@@ -2,7 +2,7 @@
 
 > 교환학생 시절 CS467 캡스톤 과목에서 진행한 빅데이터 프로젝트입니다. Spotify 트랙/오디오 특성 데이터와 Million Musical Tweets Dataset(MMTD)을 결합해, 음악의 인기·가사·화성적 특징이 시간·지역에 따라 어떻게 변화하는지 다각도로 분석했습니다.
 
-> 📌 팀 프로젝트로, 이 리포지토리는 팀원 리포지토리에서 시작해 개인 정리한 버전입니다.
+> 📌 4인 팀 프로젝트로, 이 리포지토리는 팀원 리포지토리에서 시작해 개인 정리한 버전입니다.
 
 ## 📖 프로젝트 소개
 
@@ -19,8 +19,9 @@
 
 `global_map/map.ipynb`를 담당했습니다.
 
-- MMTD(Million Musical Tweets Dataset)의 트윗 로그와 Spotify 트랙 메타데이터를 `artist_name` + `track_title` 기준으로 병합
-- 국가별로 가장 많이 언급된 장르를 집계하고, `umbrella_genre`(세부 장르를 상위 카테고리로 그룹화)로 정제해 노이즈 감소
+- MMTD(Million Musical Tweets Dataset)의 트윗 로그와 Spotify 트랙 메타데이터를 `artist_name` + `track_title` 기준으로 병합 (약 84만 건)
+- 국가별로 가장 많이 언급된 장르를 집계하고, `umbrella_genre`(세부 장르를 15개 대분류로 그룹화)로 정제해 노이즈 감소
+- 병합한 약 84만 건 중 56.2%는 장르를 알 수 없는 값(Unknown)
 - `geopandas`로 세계 지도(Natural Earth shapefile) 위에 국가별 선호 장르를 색상으로 매핑해 시각화
 - 트윗 언급 횟수 기준 상위 인기곡과 평균 인기도(popularity)를 함께 집계해 국가 간 비교 근거로 활용
 
