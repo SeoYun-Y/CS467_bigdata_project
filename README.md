@@ -21,7 +21,7 @@
 
 - MMTD(Million Musical Tweets Dataset)의 트윗 로그와 Spotify 트랙 메타데이터를 `artist_name` + `track_title` 기준으로 병합 (약 84만 건)
 - 국가별로 가장 많이 언급된 장르를 집계하고, `umbrella_genre`(세부 장르를 15개 대분류로 그룹화)로 정제해 노이즈 감소
-- 병합한 약 84만 건 중 56.2%는 장르를 알 수 없는 값(Unknown)
+- 병합한 약 84만 건 중 56.2%는 장르를 알 수 없는 값(Unknown) → 장르를 아는 약 37만 건으로 지도 제작
 - `geopandas`로 세계 지도(Natural Earth shapefile) 위에 국가별 선호 장르를 색상으로 매핑해 시각화
 - 트윗 언급 횟수 기준 상위 인기곡과 평균 인기도(popularity)를 함께 집계해 국가 간 비교 근거로 활용
 
