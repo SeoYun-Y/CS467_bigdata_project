@@ -1,6 +1,6 @@
-# 🎵 Music Trends & Global Listening Patterns (CS467 Capstone Project)
+# 🎵 Music Trends & Global Listening Patterns (CS467 Big Data Course Project)
 
-> 교환학생 시절 CS467 캡스톤 과목에서 진행한 빅데이터 프로젝트입니다. Spotify 트랙/오디오 특성 데이터와 Million Musical Tweets Dataset(MMTD)을 결합해, 음악의 인기·가사·화성적 특징이 시간·지역에 따라 어떻게 변화하는지 다각도로 분석했습니다.
+> 교환학생 시절 CS467(Big Data) 수업에서 진행한 빅데이터 프로젝트입니다. Spotify 트랙/오디오 특성 데이터와 Million Musical Tweets Dataset(MMTD)을 결합해, 음악의 인기·가사·화성적 특징이 시간·지역에 따라 어떻게 변화하는지 다각도로 분석했습니다.
 
 > 📌 4인 팀 프로젝트로, 이 리포지토리는 팀원 리포지토리에서 시작해 개인 정리한 버전입니다.
 
